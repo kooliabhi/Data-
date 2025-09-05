@@ -1,0 +1,111 @@
+﻿JSS Science and Technology University - MCA Program Structure & Full Syllabus 2024-26
+1. Programme Goals and Outcomes
+Programme Educational Objectives (PEOs)
+* Excel as computer application professionals with the right blend of computational skills, analysis, designing, project management, and research qualities.
+* Address real-time problems with problem investigation, innovative thinking, use of modern tools, and financial management skills.
+* Exhibit professionalism with communication skills, ethical values, leadership skills, entrepreneurship qualities, and concern towards the environment to serve society.
+Programme Outcomes (POs)
+* Foundation Knowledge: Apply knowledge of mathematics, programming logic, and coding fundamentals for solution architecture and problem-solving.
+* Problem Analysis: Identify, review, formulate, and analyze problems focusing on customer requirements using critical thinking.
+* Development of Solutions: Design, develop, and investigate problems with an innovative approach for solutions incorporating ESG/SDG goals.
+* Modern Tool Usage: Select, adapt, and apply modern computational tools and algorithms with an understanding of their limitations.
+* Individual and Teamwork: Function and communicate effectively as an individual or a team leader in diverse and multidisciplinary groups using methodologies like Agile.
+* Project Management and Finance: Use principles of project management (scheduling, work breakdown) and finance for profitable project management.
+* Ethics: Commit to professional ethics in managing software projects, including aspects of cybersecurity.
+* Life-long learning: Develop change management skills and the ability to learn and keep up with contemporary technologies.
+Programme Specific Outcomes (PSOs)
+* Proficient in computational skills, analyzing, designing, project management, and research qualities.
+* An effective individual or a team player adaptable to the changing requirements of the technical world through lifelong learning.
+* Serve society effectively by adopting effective communication, ethics, leadership, and entrepreneurship qualities, considering environmental concerns.
+2. MCA Program Credit Pattern (Total Credits: 90)
+* Semester I: 26 credits
+* Semester II: 24 credits
+* Semester III: 25 credits
+* Semester IV: 15 credits
+3. Detailed Course Structure by Semester
+SEMESTER I Course List
+* 24MCA110: Python Programming
+* 24MCA120: Data Structures using C++
+* 24MCA130: Relational Database Management System
+* 24MCA140: Mathematical Foundation for Computer Applications
+* 24MCA150: Business Systems
+* 24MCA16Y: Professional Elective 1 (Options: 24MCA161, 24MCA162, 24MCA163)
+* 24MCA11L: Python Programming Laboratory
+* 24MCA12L: Data Structures using C++ Laboratory
+* 24MCA13L: Relational Database Management System Laboratory
+* 24MCA17A: Professional Communication and Ethics
+SEMESTER II Course List
+* 24MCA210: Java and J2EE
+* 24MCA220: Advanced Algorithms
+* 24MCA230: Software Engineering
+* 24MCA240: Research Methodologies
+* 24MCA250: Mini Project with Seminar
+* 24MCA26Y: Professional Elective 2 (Options: 24MCA261, 24MCA262, 24MCA263)
+* 24MCA21L: Java and J2EE Laboratory
+* 24MCA22L: Advanced Algorithms Laboratory
+* 24MCA2X0E: OPEN ELECTIVE (Options: 24MCA270E, 24MCA280E)
+SEMESTER III Course List
+* 24MCA310: Web Technologies
+* 24MCA320: .Net Technologies
+* 24MCA330: Mobile Applications
+* 24MCA340: Computer Networks and Cryptography
+* 24MCA350: Cloud Computing
+* 24MCA36Y: Professional Elective 3 (Options: 24MCA361, 24MCA362, 24MCA363)
+* 24MCA31L: Web Technologies Laboratory
+* 24MCA32L: .Net Technologies Laboratory
+* 24MCA37A: Entrepreneurship
+SEMESTER IV Course List
+* 24MCA41P: Major Project
+4. Full Course Syllabi
+24MCA110: Python Programming
+* Unit 1: Python Basics: Interactive execution, comments, types, names, operators, functions, print statement, indexing, modules, bitwise operators, control flow (if, elif, while, for), break, continue, pass, recursive functions, global names, exceptions. Data structures: Strings, Lists, Tuples, Dictionaries.
+* Unit 2: Functional Programming and GUI: The Functional Programming Paradigm (Mapping, Filtering, Reduction), Lambda Functions, List Comprehensions. GUI programming with Tkinter, building an application, Tkinter widgets, screen layout, events, bindings, and callbacks.
+* Unit 3: Numpy Basics: The NumPy ndarray, creating ndarrays, data types, arithmetic with NumPy arrays, basic and fancy indexing, slicing, transposing arrays, swapping axes, Universal Functions (ufuncs), and array-oriented programming.
+* Unit 4: Pandas: Introduction to Panda's data structures (Series, DataFrame, Index objects), reindexing, dropping entries, indexing, selection, filtering, sorting, ranking, summarizing and computing descriptive statistics, correlation, and covariance.
+* Unit 5: Plotting and Visualization: A brief Matplotlib API primer (Figures, subplots, colors, markers, line styles, ticks, labels, legends). Plotting with Pandas and Seaborn for line plots, bar plots, histograms, density plots, scatter plots, and facet grids.
+24MCA120: Data Structures using C++
+* Unit 1: Introduction to OOPS: Fundamentals: Tokens, Keywords, Identifiers, Data Types, Variables, Operators in C++, Scope resolution, Manipulators, Type casting, Control structures, Friend function, Memory management operators.
+* Unit 2: Introduction to Abstract Data Types: The stack as an ADT (push, pop), Infix, Prefix, Postfix conversions. The Queue as an ADT, implementation of queue, Priority Queue, Circular Queue.
+* Unit 3: Linked list as an ADT: Linked List, Inserting and Removing nodes, Singly linked List, Doubly Linked List, Linked list Implementation of Stacks and Queues. Dictionaries, Hash Table Representation, Hash Functions.
+* Unit 4: Trees as an ADT: Binary Tree, Properties, Representation, Common operations. Binary Search Tree (BST) definitions, ADT, operations, and implementation. AVL Trees.
+* Unit 5: Graphs as an ADT: Definitions, Properties, Representation of Unweighted & Weighted Graphs, Graph search Methods (BFS, DFS), Spanning Trees, Shortest path Algorithms (Unweighted Shortest Paths, Dijkstra's Algorithm), All-pair Shortest path (Floyd Warshall's Algorithm).
+24MCA130: Relational Database Management System
+* Unit 1: Introduction: Database-System Applications, Purpose, View of Data, Database Languages, Relational Databases, Database Design, Storage and Querying, Transaction Management, Architecture. Introduction to the Relational Model: Structure, Schema, Keys, Schema Diagrams, Relational Query Languages.
+* Unit 2: Database Design and the E-R Model: Overview of the Design Process, The Entity-Relationship Model, Constraints, Removing Redundant Attributes, E-R Diagrams, Reduction to Relational Schemas, Extended E-R Features.
+* Unit 3: Introduction to SQL: Overview of SQL, SQL Data Definition, Basic Structure of SQL Queries, Set Operations, Null Values, Aggregate Functions, Nested Subqueries, Modification of the Database. Intermediate SQL: Join Expressions, Views, Transactions, Integrity Constraints.
+* Unit 4: Advanced SQL: Accessing SQL from a Programming Language, Functions and Procedures, Triggers, Recursive Queries, Advanced Aggregation Features, OLAP. Formal Relational Query Languages: The Relational Algebra, The Tuple Relational Calculus, The Domain Relational Calculus.
+* Unit 5: Relational Database Design: Features of Good Relational Design, Atomic Domains and First Normal Form (1NF), Decomposition Using Functional Dependencies, Functional Dependency Theory, Algorithms for Decomposition, Multivalued Dependencies, More Normal Forms.
+24MCA140: Mathematical Foundation for Computer Applications
+* Unit 1: Statistics and Probability: Measures of Central Tendency and Dispersion (Mean, Median, Mode), Correlation and Regression Analysis. Probability: Sample Spaces, Events, Multiplication Rule, Permutation and Combination.
+* Unit 2: Computer Arithmetic and Curve Fitting: Numbers and their Accuracy, Floating-Point Representation, Errors in Approximation. Curve Fitting: Method of Least Squares, fitting curves of type y=ab^x, y=ax^b, and pv^r=k.
+* Unit 3: Relations and Functions: Cartesian products and Relations, Properties of Relations, Functions (Plain, One-to-One, Onto), The Pigeon-hole principle, Stirling Numbers of the Second Kind, Function composition.
+* Unit 4: Directed Graphs and Graphs: Directed Graphs, Graphs, Operations on Graphs, Isomorphism, Walks and their classification, Subgraphs.
+* Unit 5: Trees: Trees and their Basic properties, Prefix codes and Weighted trees, Optimization: Minimal Spanning Trees, Rooted trees.
+24MCA150: Business Systems
+* Unit 1: Introduction to System Concepts: System concepts, control, types, efficiency. System development models (SSAD, OOA). Information concepts, quality, classification, and data collection methods.
+* Unit 2: Foundation Concepts in Business: Fundamental roles of Information Systems (IS) in business, components of IS (people, hardware, software, data, network), IS activities, and types of IS (operations support, management support).
+* Unit 3: E-Business Systems: Cross-functional enterprise applications, enterprise application integration, transaction processing systems, enterprise collaboration systems. Functional business systems: marketing, manufacturing, HRM, accounting, financial management.
+* Unit 4: Introduction to E-commerce: Scope, technologies, categories, essential processes. Electronic payment systems (EFT), Customer Relationship Management (CRM), Enterprise Resource Planning (ERP), and Supply Chain Management (SCM).
+* Unit 5: Developing Business/IT Solutions: Systems Development Life Cycle (SDLC), feasibility study, systems analysis, systems design, prototyping, user interface design, end-user development, project management, system implementation and maintenance.
+24MCA161: Image Processing and Pattern Recognition (Elective)
+* Unit 1: Image Processing and Enhancement: Basic relationships between pixels, gray level transformations, histogram processing, enhancement using arithmetic/logic operations, spatial filtering (smoothing, sharpening).
+* Unit 2: Image Restoration and Segmentation: Image degradation/restoration model, noise models, spatial filtering for noise, order-statistic filters. Segmentation fundamentals, point, line, and edge detection, thresholding (global, Otsu's method).
+* Unit 3: Pattern Recognition and Data Representation: Pattern recognition system design cycle, learning and adaptation. Data structures for pattern representation (vectors, strings, logical descriptions).
+* Unit 4: Feature Extraction and Feature Selection: Normalization, similarity measures, feature extraction (Fisher's linear discriminant, PCA), dimension reduction methods.
+* Unit 5: Learning Models: Nearest Neighbour (NN) algorithm, k-Nearest Neighbour (KNN), decision trees, Bayes theorem, minimum error rate classifier, Naive Bayes classifier, Support Vector Machines (SVM), unsupervised learning (hierarchical and partitional clustering, k-means).
+24MCA162: Data Warehouse and Mining (Elective)
+* Unit 1: Introduction to Data Warehousing: Three-layer architecture, concepts, components, data marts, OLTP vs Data Warehousing, metadata management.
+* Unit 2: Building a Data Warehouse: Planning, creating, maintaining. Conceptual Modeling, Multidimensional Data Model (MDM), OLAP servers, Data Cube, schemas (Stars, snowflakes, fact constellations).
+* Unit 3: Introduction to Data Mining: Concepts, types of data and patterns. Data Preprocessing (cleaning, reduction, transformation). Mining frequent patterns, associations (Market Basket Analysis), Apriori and FP-Tree growth algorithms.
+* Unit 4: Classification: Basic Concepts, Decision Tree Induction, Bayes Classification Methods, Rule-Based Classification, Model Evaluation, Support Vector Machine (SVM), K-Nearest-Neighbour (KNN) Classifiers.
+* Unit 5: Cluster Analysis: Partitioning Methods (k-Means), Hierarchical Methods, Density-Based Methods, Grid-Based Methods, Evaluation of Clustering.
+24MCA163: Enterprise Resource Planning (ERP) (Elective)
+* Unit 1: Introduction to ERP: Enterprise overview, Business Processes, Basics of ERP, Justifying ERP Investments, Risks and Benefits of ERP.
+* Unit 2: ERP and Technology: Related Technologies: Business Intelligence (BI), Business Analytics (BA), E-Commerce, Business Process Reengineering (BPR), Data Warehousing, Data Mining, On-line Analytical Processing (OLAP).
+* Unit 3: ERP and Advanced Technologies: Product Life Cycle Management (PLM), Supply Chain Management (SCM), Customer Relationship Management (CRM), Geographic Information System (GIS), Advanced Technology and ERP Security.
+* Unit 4: ERP Implementation: Implementation Challenges, Transition Strategies, ERP Implementation Life Cycle, Pre-Implementation Tasks, Methodologies, Contracts, Training, Data Migration, Project Management, Post-Implementation Activities.
+* Unit 5: The Business Modules & ERP Market: Business Modules of an ERP Package (Financials, Manufacturing, Human Resources, Plant Maintenance, Materials Management, Quality Management, Marketing, Sales, Distribution, Services), ERP Marketplace and Vendors.
+24MCA240: Research Methodologies
+* Unit 1: Introduction to Research Methodology and Defining Research Problem: Meaning, objectives, types, and significance of research. Research methods vs. methodology, the research process, and criteria for good research. Selecting a research problem, techniques for defining it, and the importance of a literature review (primary and secondary sources).
+* Unit 2: Research Design and Sampling Design: Meaning and need for research design, features of good design, and principles of experimental designs. Sample design, sampling vs. non-sampling errors, types of sampling (Non-probability, Probability, Complex random). Measurement & Scaling techniques for quantitative and qualitative data.
+* Unit 3: Methods of Data Collection, Interpretation, and Report Writing: Collection of Primary Data (Observation, Interview, Questionnaires, Schedules) and Secondary Data. Case Study Method. The technique of Interpretation, significance of Report Writing, steps, layout, types of reports, oral presentation, and mechanics of writing a research report.
